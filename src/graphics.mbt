@@ -31,10 +31,28 @@ pub fn set_color(color : Color, rgb : RGB) -> Unit {
 ///
 /// The `palette` fixed array is expected to have 16 elements.
 /// If it has more, then only the first 16 values in the palette are used.
-pub fn set_color_palette(palette : FixedArray[RGB]) -> Unit {
+pub fn set_palette(palette : FixedArray[RGB]) -> Unit {
   for i, color in palette[0:16] {
     set_color(Color::from_int(i), color)
   }
+}
+
+///|
+/// Replace a color on the screen/canvas with another color.
+///
+/// Only affects pixels currently present on the screen.
+/// Does not affect future drawing operations or the color palette.
+pub fn replace_color(c1 : Color, c2 : Color) -> Unit {
+  @ffi.replace_color(c1.to_int(), c2.to_int())
+}
+
+///|
+/// Swap two colors on the screen/canvas.
+///
+/// Only affects pixels currently present on the screen.
+/// Does not affect future drawing operations or the color palette.
+pub fn swap_colors(c1 : Color, c2 : Color) -> Unit {
+  @ffi.swap_colors(c1.to_int(), c2.to_int())
 }
 
 ///|

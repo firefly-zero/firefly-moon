@@ -13,6 +13,12 @@ pub fn flip_y() = "graphics" "flip_y"
 pub fn set_color(c : Int32, r : Int32, g : Int32, b : Int32) = "graphics" "set_color"
 
 ///|
+pub fn replace_color(c1 : Int32, c2 : Int32) = "graphics" "replace_color"
+
+///|
+pub fn swap_colors(c1 : Int32, c2 : Int32) = "graphics" "swap_colors"
+
+///|
 /// Render a single pixel.
 pub fn draw_point(x : Int32, y : Int32, color : Int32) = "graphics" "draw_point"
 
