@@ -1,9 +1,9 @@
 name = "firefly/firefly"
 
-version = "0.11.0"
+version = "0.11.1"
 
 import {
-  "applejag/micromath@0.3.0",
+  "applejag/micromath@0.4.0",
 }
 
 readme = "README.md"

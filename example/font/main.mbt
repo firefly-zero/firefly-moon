@@ -16,7 +16,7 @@ pub fn boot() -> Unit {
 }
 
 ///|
-let frame : Ref[Int] = Ref(0)
+let frame : Ref[Int32] = Ref(0)
 
 ///|
 /// update is called ~60 times per second.
@@ -73,8 +73,8 @@ fn draw_text_shadow(
   font : @firefly.Font,
   point : Point,
   text_color : Color,
-  shadow_offset? : Point = Point::new(1, 1),
-  shadow_color? : Color = Gray,
+  shadow_offset~ : Point = Point::new(1, 1),
+  shadow_color~ : Color = Gray,
 ) -> Unit {
   @firefly.draw_text(text, font, point + shadow_offset, shadow_color)
   @firefly.draw_text(text, font, point, text_color)
@@ -86,7 +86,7 @@ fn draw_text_rainbow(
   text : BytesView,
   font : @firefly.Font,
   point : Point,
-  text_colors? : FixedArray[Color] = [
+  text_colors~ : FixedArray[Color] = [
     Red,
     Orange,
     Yellow,
@@ -97,7 +97,7 @@ fn draw_text_rainbow(
     Blue,
     Purple,
   ],
-  index_offset? : Int = 0,
+  index_offset~ : Int32 = 0,
 ) -> Unit {
   let char_width = font.char_width()
   for i, byte in text {

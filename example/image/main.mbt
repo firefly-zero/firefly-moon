@@ -31,7 +31,7 @@ pub fn update() -> Unit {
 /// is slow and needs more resources.
 /// This is the best place to call all drawing functions.
 pub fn render() -> Unit {
-  let mut x : Int = 30
+  let mut x : Int32 = 30
   for image in images {
     image.draw(Point::new(x, 30))
     x += image.width()

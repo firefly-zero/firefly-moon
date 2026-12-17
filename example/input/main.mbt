@@ -129,7 +129,7 @@ fn draw_pad_input() -> Unit {
 }
 
 ///|
-fn draw_dpad_sector(pad_pos : Point, index : Int, pressed : Bool) -> Unit {
+fn draw_dpad_sector(pad_pos : Point, index : Int32, pressed : Bool) -> Unit {
   @firefly.draw_sector(
     pad_pos,
     31,
