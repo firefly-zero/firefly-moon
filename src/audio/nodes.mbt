@@ -7,7 +7,36 @@ pub impl Node for Out with fn id(_self) -> UInt32 {
 }
 
 ///|
-pub extend Out with Node::{id}
+pub extend Out with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// The output audio node. Mixes all inputs and plays them on the device's speaker.
@@ -25,7 +54,36 @@ pub impl Node for Mix with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Mix with Node::{id}
+pub extend Mix with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_all_for_one`.
@@ -39,7 +97,36 @@ pub impl Node for AllForOne with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend AllForOne with Node::{id}
+pub extend AllForOne with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_gain`.
@@ -53,7 +140,36 @@ pub impl Node for Gain with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Gain with Node::{id}
+pub extend Gain with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_loop`.
@@ -67,7 +183,36 @@ pub impl Node for Loop with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Loop with Node::{id}
+pub extend Loop with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_concat`.
@@ -81,7 +226,36 @@ pub impl Node for Concat with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Concat with Node::{id}
+pub extend Concat with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_pan`.
@@ -95,7 +269,36 @@ pub impl Node for Pan with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Pan with Node::{id}
+pub extend Pan with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_mute`.
@@ -109,7 +312,36 @@ pub impl Node for Mute with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Mute with Node::{id}
+pub extend Mute with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_pause`.
@@ -129,7 +361,36 @@ pub impl Node for Pause with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Pause with Node::{id}
+pub extend Pause with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_track_position`.
@@ -143,7 +404,36 @@ pub impl Node for TrackPosition with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend TrackPosition with Node::{id}
+pub extend TrackPosition with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_low_pass`.
@@ -157,7 +447,36 @@ pub impl Node for LowPass with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend LowPass with Node::{id}
+pub extend LowPass with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_high_pass`.
@@ -171,7 +490,36 @@ pub impl Node for HighPass with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend HighPass with Node::{id}
+pub extend HighPass with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_take_left`.
@@ -185,7 +533,36 @@ pub impl Node for TakeLeft with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend TakeLeft with Node::{id}
+pub extend TakeLeft with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_take_right`.
@@ -199,7 +576,36 @@ pub impl Node for TakeRight with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend TakeRight with Node::{id}
+pub extend TakeRight with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_swap`.
@@ -213,7 +619,36 @@ pub impl Node for Swap with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Swap with Node::{id}
+pub extend Swap with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// A marker for a specific node type. See `Node::add_clip`.
@@ -227,7 +662,36 @@ pub impl Node for Clip with fn id(self) -> UInt32 {
 }
 
 ///|
-pub extend Clip with Node::{id}
+pub extend Clip with Node::{
+  id,
+  add_sine,
+  add_square,
+  add_sawtooth,
+  add_triangle,
+  add_noise,
+  add_empty,
+  add_zero,
+  add_file,
+  add_mix,
+  add_all_for_one,
+  add_gain,
+  add_loop,
+  add_concat,
+  add_pan,
+  add_mute,
+  add_pause,
+  add_peer,
+  add_track_position,
+  add_low_pass,
+  add_high_pass,
+  add_take_left,
+  add_take_right,
+  add_swap,
+  add_clip,
+  reset,
+  reset_all,
+  clear,
+}
 
 ///|
 /// Modulate the gain level.

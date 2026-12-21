@@ -14,7 +14,7 @@ let board : Board = 1
 let font : Ref[@firefly.Font] = Ref(Default::default())
 
 ///|
-let players : Array[Player] = Array::new(capacity=4)
+let players : Array[Player] = Array(capacity=4)
 
 ///|
 struct Player {

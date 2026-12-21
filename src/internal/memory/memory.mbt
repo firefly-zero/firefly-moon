@@ -4,7 +4,6 @@
 /// When converting values to raw pointers, MoonBit runtime may deallocate the value
 /// before Firefly runtime consumes it. To prevent this, call "keep"
 /// at the end of the function to keep the value from being deallocated too early.
-#inline
 pub fn[T] keep(v : T) -> Unit = "%ignore"
 
 ///|
@@ -26,14 +25,12 @@ pub fn bytesview_size(bytes : BytesView) -> Int32 {
 }
 
 ///|
-#inline
 #borrow(bytes)
 pub extern "wasm" fn fixedbytes_addr(bytes : FixedArray[Byte]) -> UInt32 =
   #|(func (param i32) (result i32)
   #|  (i32.add (local.get 0) (i32.const 8)))
 
 ///|
-#inline
 #borrow(bytes)
 pub extern "wasm" fn bytes_addr(bytes : Bytes) -> UInt32 =
   #|(func (param i32) (result i32)

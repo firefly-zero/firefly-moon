@@ -1,8 +1,7 @@
 ///|
 /// Returns a random 64-bit `Double` in the range `[0.0, 1.0)`
 pub fn double() -> Double {
-  Double::convert_uint64(uint64() << 11 >> 11) /
-  Double::convert_uint64(1UL << 53)
+  (uint64() << 11 >> 11).to_double() / (1UL << 53).to_double()
 }
 
 ///|
