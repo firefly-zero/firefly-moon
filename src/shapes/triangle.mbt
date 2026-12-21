@@ -1,11 +1,15 @@
 ///|
 /// A wrapper for drawing triangles.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Triangle {
   a : Point
   b : Point
   c : Point
   style : Style
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Triangle with Shape::{draw}
 
 ///|
 /// Draw this triangle to the screen (or the current canvas, if one is set).

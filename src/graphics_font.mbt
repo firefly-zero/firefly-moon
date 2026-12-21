@@ -2,7 +2,8 @@
 /// A loaded font file.
 ///
 /// Can be loaded using `Font::load`
-struct Font(FixedArray[Byte]) derive(Default)
+#derive(Default)
+struct Font(FixedArray[Byte])
 
 ///|
 /// Convert the `Font` to a `File`.

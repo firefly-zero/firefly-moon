@@ -1,12 +1,16 @@
 ///|
 /// A wrapper for drawing arcs.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Arc {
   point : Point
   diameter : Int32
   start : Angle
   sweep : Angle
   style : Style
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Arc with Shape::{draw}
 
 ///|
 /// Draw this arc to the screen (or the current canvas, if one is set).

@@ -1,5 +1,6 @@
 ///|
-pub struct Time(UInt32) derive(Debug, Eq, Compare, Hash, Default)
+#derive(Debug, Eq, Compare, Hash, Default)
+pub struct Time(UInt32)
 
 ///|
 /// Create a `Time` value of 0.

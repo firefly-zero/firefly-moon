@@ -7,7 +7,7 @@ fn main {
 }
 
 ///|
-let images : Array[@firefly.Image] = Array::default()
+let images : Array[@firefly.Image] = Default::default()
 
 ///|
 /// boot is only called once, after all the memory is initialized.

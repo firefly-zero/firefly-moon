@@ -1,11 +1,12 @@
 ///|
 /// The RGB (Red, Green, Blue) value of a color in the palette.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct RGB {
   r : Byte
   g : Byte
   b : Byte
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shorthand for creating a new RGB.

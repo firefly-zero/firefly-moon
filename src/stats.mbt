@@ -1,19 +1,22 @@
 ///|
 /// A badge (aka achievement) ID.
-pub(all) struct Badge(Byte) derive(Eq, Compare, Hash, Default, Debug)
+#derive(Eq, Compare, Hash, Default, Debug)
+pub(all) struct Badge(Byte)
 
 ///|
 /// A board (aka score board / leader board) ID.
-pub(all) struct Board(Byte) derive(Eq, Compare, Hash, Default, Debug)
+#derive(Eq, Compare, Hash, Default, Debug)
+pub(all) struct Board(Byte)
 
 ///|
+#derive(Debug, Eq, Default)
 #valtype
 struct Progress {
   /// How many points the player has.
   done : UInt16
   /// How many points the player needs to earn the badge.
   goal : UInt16
-} derive(Debug, Eq, Default)
+}
 
 ///|
 /// True if the player got enough points to unlock the badge.

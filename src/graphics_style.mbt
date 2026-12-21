@@ -1,11 +1,12 @@
 ///|
 /// Style of a shape used when drawing.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct Style {
   fill : Color
   stroke : Color
   stroke_width : Int32
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Create a new style transparent and empty style.

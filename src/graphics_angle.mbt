@@ -1,6 +1,7 @@
 ///|
 /// An angle between two vectors, internally represented as radians.
-struct Angle(Float) derive(Debug, Eq, Compare, Hash, Default)
+#derive(Debug, Eq, Compare, Hash, Default)
+struct Angle(Float)
 
 ///|
 pub impl Show for Angle with fn output(self : Angle, logger : &Logger) -> Unit {

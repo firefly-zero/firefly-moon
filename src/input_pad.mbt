@@ -32,11 +32,12 @@ const DPAD4_THRESHOLD = 300
 /// - `Pad.x == 1000` is on the right
 /// - `Pad.y == -1000` is on downwards
 /// - `Pad.y == 1000` is on upwards
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct Pad {
   x : Int32
   y : Int32
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shorthand for creating a new `Pad`.

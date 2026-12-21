@@ -1,7 +1,8 @@
 ///|
+#derive(Eq, Compare, Hash)
 pub(all) struct Duration {
   us : Int64
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 pub fn Duration::from_microseconds(us : Int64) -> Duration {

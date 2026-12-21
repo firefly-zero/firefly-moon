@@ -1,4 +1,5 @@
 ///|
+#derive(Debug, Eq, Hash)
 pub(all) enum Language {
   /// en 🇬🇧 💂
   English
@@ -26,7 +27,7 @@ pub(all) enum Language {
   Ukrainian
   /// tp 🇨🇦 🙂
   TokiPona
-} derive(Debug, Eq, Hash)
+}
 
 ///|
 pub impl Default for Language with fn default() -> Language {

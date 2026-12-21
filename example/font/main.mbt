@@ -7,7 +7,7 @@ fn main {
 }
 
 ///|
-let my_font : Ref[@firefly.Font] = Ref(@firefly.Font::default())
+let my_font : Ref[@firefly.Font] = Ref(Default::default())
 
 ///|
 /// boot is only called once, after all the memory is initialized.

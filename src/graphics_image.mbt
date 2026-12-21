@@ -2,7 +2,8 @@
 /// A loaded image file.
 ///
 /// Can be loaded using `Image::load`
-struct Image(FixedArray[Byte]) derive(Default)
+#derive(Default)
+struct Image(FixedArray[Byte])
 
 ///|
 /// Create a new empty image of the given size.

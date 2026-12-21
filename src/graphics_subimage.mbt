@@ -1,4 +1,5 @@
 ///|
+#derive(Default)
 #valtype
 struct SubImage {
   image : Image
@@ -6,7 +7,7 @@ struct SubImage {
   point_y : Int32
   size_w : Int32
   size_h : Int32
-} derive(Default)
+}
 
 ///|
 #inline

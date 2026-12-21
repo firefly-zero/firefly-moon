@@ -10,11 +10,12 @@ pub const SCREEN_HEIGHT : Int32 = 160
 /// Bounding box for a shape.
 ///
 /// The width and height must be positive.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct Size {
   w : Int32
   h : Int32
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shortcut for creating a Size.

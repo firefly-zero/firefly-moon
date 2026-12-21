@@ -14,7 +14,7 @@ fn main {
 }
 
 ///|
-let my_font : Ref[@firefly.Font] = Ref(@firefly.Font::default())
+let my_font : Ref[@firefly.Font] = Ref(Default::default())
 
 ///|
 /// boot is only called once, after all the memory is initialized.
@@ -28,10 +28,10 @@ let input_pad : Ref[@firefly.Pad?] = Ref(None)
 
 ///|
 /// Pad value from when the user started touching the touch pad.
-let input_pad_start : Ref[@firefly.Pad] = Ref(@firefly.Pad::default())
+let input_pad_start : Ref[@firefly.Pad] = Ref(Default::default())
 
 ///|
-let input_buttons : Ref[@firefly.Buttons] = Ref(@firefly.Buttons::default())
+let input_buttons : Ref[@firefly.Buttons] = Ref(Default::default())
 
 ///|
 let cursor : Ref[Point] = Ref(
@@ -67,7 +67,7 @@ pub fn update() -> Unit {
       y: -input_delta.y * CURSOR_SENSITIVITY / 1000,
     }
     cursor.val = (cursor_old.val + cursor_delta)
-      .component_max(Point::default())
+      .component_max(Default::default())
       .component_min(Point::new_screen() - Point::new(1, 1))
   }
 }

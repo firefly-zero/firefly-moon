@@ -10,13 +10,14 @@
 /// to be active at the same time if the player presses a diagonal.
 ///
 /// A `DPad` can be obtained from the `Pad::as_dpad()` method.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct DPad8 {
   left : Bool
   right : Bool
   up : Bool
   down : Bool
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shorthand function for reading the pad input and converting it into a `DPad`.

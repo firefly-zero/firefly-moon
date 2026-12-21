@@ -1,4 +1,5 @@
 ///|
+#derive(Debug, Eq, Compare, Hash)
 pub(all) enum Color {
   /// No color (100% transparency).
   None
@@ -34,7 +35,7 @@ pub(all) enum Color {
   Gray
   /// Dark gray color: #333C57.
   DarkGray
-} derive(Debug, Eq, Compare, Hash)
+}
 
 ///|
 pub impl Show for Color with fn output(self : Color, logger : &Logger) -> Unit {

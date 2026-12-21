@@ -1,12 +1,16 @@
 ///|
 /// A wrapper for drawing circle sectors.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Sector {
   point : Point
   diameter : Int32
   start : Angle
   sweep : Angle
   style : Style
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Sector with Shape::{draw}
 
 ///|
 /// Draw this circle sector to the screen (or the current canvas, if one is set).

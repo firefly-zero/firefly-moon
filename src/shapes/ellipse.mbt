@@ -1,10 +1,14 @@
 ///|
 /// A wrapper for drawing ellipses.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Ellipse {
   point : Point
   size : Size
   style : Style
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Ellipse with Shape::{draw}
 
 ///|
 /// Draw this ellipse to the screen (or the current canvas, if one is set).

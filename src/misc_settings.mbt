@@ -1,4 +1,5 @@
 ///|
+#derive(Debug, Eq)
 pub(all) struct Settings {
   /// The preferred color scheme of the player.
   theme : Theme
@@ -20,4 +21,4 @@ pub(all) struct Settings {
   contrast : Bool
   /// If true, the player wants to see easter eggs, holiday effects, and weird jokes.
   easter_eggs : Bool
-} derive(Debug, Eq)
+}

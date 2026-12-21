@@ -1,10 +1,14 @@
 ///|
 /// A wrapper for drawing circles.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Circle {
   point : Point
   diameter : Int32
   style : Style
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Circle with Shape::{draw}
 
 ///|
 /// Draw this circle to the screen (or the current canvas, if one is set).

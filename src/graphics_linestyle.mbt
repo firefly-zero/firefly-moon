@@ -1,10 +1,11 @@
 ///|
 /// Style of a line used when drawing.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct LineStyle {
   color : Color
   width : Int32
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shorthand for creating a new LineStyle.

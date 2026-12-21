@@ -3,6 +3,7 @@
 pub const SAMPLE_RATE : UInt32 = 44_100
 
 ///|
+#derive(Debug, Eq, Compare, Hash)
 pub(all) enum Pitch {
   C
   Cs
@@ -16,7 +17,7 @@ pub(all) enum Pitch {
   A
   As
   B
-} derive(Debug, Eq, Compare, Hash)
+}
 
 ///|
 pub fn Pitch::from_char(char : Char) -> Pitch? {

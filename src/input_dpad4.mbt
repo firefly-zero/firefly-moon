@@ -5,6 +5,7 @@
 /// The middle of the pad is a "dead zone" pressing which will not activate any direction.
 ///
 /// Implements all the same methods as `DPad4`.
+#derive(Debug, Eq, Compare, Hash)
 #valtype
 pub(all) enum DPad4 {
   None
@@ -12,7 +13,7 @@ pub(all) enum DPad4 {
   Right
   Up
   Down
-} derive(Debug, Eq, Compare, Hash)
+}
 
 ///|
 /// Given the old state, get directions that were not pressed previously but are

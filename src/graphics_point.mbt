@@ -2,11 +2,12 @@
 /// A point on the screen.
 ///
 /// Typically, the upper-left corner of a bounding box of a shape.
+#derive(Debug, Eq, Compare, Hash, Default)
 #valtype
 pub(all) struct Point {
   x : Int32
   y : Int32
-} derive(Debug, Eq, Compare, Hash, Default)
+}
 
 ///|
 /// Shortcut for creating a `Point`.

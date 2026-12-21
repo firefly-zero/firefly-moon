@@ -2,7 +2,8 @@
 /// A loaded file.
 ///
 /// Can be loaded using `File::load`
-struct File(FixedArray[Byte]) derive(Default)
+#derive(Default)
+struct File(FixedArray[Byte])
 
 ///|
 /// Creates a `File` from a fixed-sized byte array.

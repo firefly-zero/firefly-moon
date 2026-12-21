@@ -1,4 +1,5 @@
 ///|
+#derive(Debug, Eq)
 #valtype
 pub(all) struct Theme {
   id : UInt16
@@ -10,7 +11,7 @@ pub(all) struct Theme {
   accent : Color
   /// The background color, the most contrast color to primary.
   bg : Color
-} derive(Debug, Eq)
+}
 
 ///|
 pub impl Default for Theme with fn default() -> Theme {

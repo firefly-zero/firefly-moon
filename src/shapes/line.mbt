@@ -1,10 +1,14 @@
 ///|
 /// A wrapper for drawing lines.
+#derive(Debug, Eq, Compare, Hash, Default)
 pub(all) struct Line {
   a : Point
   b : Point
   style : LineStyle
-} derive(Debug, Eq, Compare, Hash, Default)
+}
+
+///|
+pub extend Line with Shape::{draw}
 
 ///|
 /// Draw this line to the screen (or the current canvas, if one is set).

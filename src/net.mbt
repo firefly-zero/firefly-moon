@@ -11,10 +11,11 @@ pub trait AnyPeer {
 ///
 /// **IMPORTANT:** Using this type may cause state drift between device in multiplayer.
 /// See [the docs](https://docs.fireflyzero.com/dev/net/) for more info.
+#derive(Hash)
 #valtype
 struct Me {
   raw : Int32
-} derive(Hash)
+}
 
 ///|
 pub impl AnyPeer for Me with fn to_int(self : Me) -> Int32 {
@@ -29,10 +30,11 @@ pub fn Me::equal(self : Self, peer : Peer) -> Bool {
 
 ///|
 /// Multi-player peer/player ID.
+#derive(Eq, Compare, Hash)
 #valtype
 struct Peer {
   raw : Int32
-} derive(Eq, Compare, Hash)
+}
 
 ///|
 pub impl AnyPeer for Peer with fn to_int(self : Peer) -> Int32 {
